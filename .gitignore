@@ -1,0 +1,46 @@
+# Secrets and credentials: never commit
+.env
+*.env
+.env.*
+secrets/
+*.secret
+*.pem
+*.key
+auth.json
+credentials*.json
+token*.json
+
+# Browser automation state
+playwright-profile/
+browser-profile/
+*.profile/
+
+# Runtime state
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+logs/
+*.log
+spool/
+debug/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

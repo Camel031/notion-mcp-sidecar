@@ -1,0 +1,30 @@
+[project]
+name = "notion-mcp-sidecar"
+version = "0.1.0"
+description = "MCP sidecar that gives the Hermes LINE assistant narrow, validated access to Notion"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "mcp>=2.2,<3",
+    "httpx>=0.27,<1",
+    "pydantic>=2.12,<3",
+    "starlette>=0.27",
+    "uvicorn>=0.31",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "anyio>=4.9",
+    "ruamel.yaml==0.18.17",
+]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/notion_mcp_sidecar"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests", "deploy/hermes", "scripts"]
